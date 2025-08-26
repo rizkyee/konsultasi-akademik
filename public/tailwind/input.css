@@ -1,0 +1,10 @@
+@import "tailwindcss";
+/* Tambahkan aturan x-cloak di sini juga untuk memastikan terkompilasi */
+/*[x-cloak] {*/
+/*    display: none !important;*/
+/*}*/
+
+/*!* Opsional: Atur font-family Inter secara global jika tidak diatur oleh Tailwind base *!*/
+/*body {*/
+/*    font-family: 'Inter', sans-serif;*/
+/*}*/
